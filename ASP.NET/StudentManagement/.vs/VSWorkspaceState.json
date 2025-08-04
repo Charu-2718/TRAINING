@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BusinessLayer",
+    "\\DataAccessLayer",
+    "\\PresentationLayer"
+  ],
+  "SelectedNode": "\\PresentationLayer\\PresentationLayer.csproj",
+  "PreviewInSolutionExplorer": false
+}

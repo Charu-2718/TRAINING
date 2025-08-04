@@ -1,0 +1,15 @@
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\BusinessLayer.AssemblyInfo.cs
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\bin\Debug\net9.0\BusinessLayer.deps.json
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\bin\Debug\net9.0\BusinessLayer.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\bin\Debug\net9.0\BusinessLayer.pdb
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\bin\Debug\net9.0\DataAccessLayer.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\bin\Debug\net9.0\DataAccessLayer.pdb
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\Business.EA331CBA.Up2Date
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\BusinessLayer.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\refint\BusinessLayer.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\BusinessLayer.pdb
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\BusinessLayer\obj\Debug\net9.0\ref\BusinessLayer.dll

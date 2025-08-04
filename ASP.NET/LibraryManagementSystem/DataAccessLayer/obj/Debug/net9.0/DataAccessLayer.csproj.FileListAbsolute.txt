@@ -1,0 +1,14 @@
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.AssemblyInfo.cs
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\bin\Debug\net9.0\DataAccessLayer.deps.json
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\bin\Debug\net9.0\DataAccessLayer.runtimeconfig.json
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\bin\Debug\net9.0\DataAccessLayer.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\bin\Debug\net9.0\DataAccessLayer.pdb
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\refint\DataAccessLayer.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.pdb
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\DataAccessLayer.genruntimeconfig.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\LibraryManagementSystem\DataAccessLayer\obj\Debug\net9.0\ref\DataAccessLayer.dll

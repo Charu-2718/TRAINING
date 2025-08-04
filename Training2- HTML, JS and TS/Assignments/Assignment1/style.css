@@ -1,0 +1,353 @@
+/* ========== Base Reset ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e2b2b2;
+  color: #3A3A3A;
+  line-height: 1.6;
+  font-family: Arial, sans-serif;
+}
+
+/* ========== Navigation ========== */
+nav {
+  background-color: #e2b2b2;
+  border-bottom: 2px solid #000000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  padding: 12px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: #000000;
+  text-decoration: wavy;
+  font-weight: bolder;
+  padding: 6px 40px;
+  border-radius: 40px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #e1c0c0;
+}
+
+/* ========== Hero Section ========== */
+.hero {
+  text-align: center;
+  padding: 50px 10px;
+  background-color: #681818;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.profile-photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #000000;
+  animation: pulse 2s ease-in-out 2;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  color: #f2dada;
+}
+
+.hero p {
+  color: #fffefe;
+  margin-top: 5px;
+}
+
+.hero .social-icons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.hero .social-icons a {
+  color: #ffffff;
+  background-color: transparent;
+  padding: 10px;
+  border-radius: 50%;
+  text-align: center;
+  text-decoration: none;
+  font-size: 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.hero .social-icons a:hover {
+  background-color: #e1c0c0;
+  transform: scale(1.1);
+}
+
+.hero .leetcode-icon {
+  width: 26px;
+  height: 26px;
+  filter: grayscale(100%);
+}
+
+/* ========== Sections ========== */
+section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+/* ========== Table ========== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: #dfb5b5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+th, td {
+  padding: 5px;
+  border: 3px solid #101010;
+  text-align: center;
+  color: #3A3A3A;
+}
+
+th {
+  background-color: #9cccbb;
+}
+
+/* ========== Skills, Hobbies, Lists ========== */
+.skills ol,
+.project-content ul {
+  padding-left: 20px;
+  color: #7D7D7D;
+}
+
+.hobbies {
+  text-align: left;
+  margin-top: 30px;
+}
+
+.hobby-row {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.hobby-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hobby-item img {
+  width: 140px;
+  border-radius: 12px;
+  background-color: transparent;
+  border: 2px solid #FFB5A7;
+}
+
+.hobby-item p {
+  margin-top: 8px;
+  font-weight: 500;
+  color: #f5f5f5;
+}
+
+/* ========== Projects Grid ========== */
+.projects-grid-section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.projects-grid-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+.project-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 2px solid #000000;
+  background-color: white;
+  padding: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.project-card {
+  position: relative;
+  border-radius: 12px;
+  background-color: #681818;
+  width: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 2px solid #000000;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-title {
+  font-size: 1.5rem;
+  color: #f2dada;
+  font-weight: bold;
+}
+
+/* Hidden by default */
+.project-content {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover .project-content {
+  opacity: 1;
+  max-height: 500px;
+  margin-top: 10px;
+}
+
+.project-content p {
+  color: #ffffff;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.project-content ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.project-content ul li {
+  display: inline-block;
+  margin: 0 6px;
+  padding: 4px 10px;
+  background-color: #001f4a;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+
+.project-content a {
+  background-color: #9d4131;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+}
+
+.project-content a:hover {
+  background-color: #e2b2b2;
+}
+
+/* ========== Details Dropdown ========== */
+details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #3A3A3A;
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+details p {
+  color: #7D7D7D;
+  margin-top: 5px;
+}
+
+/* ========== About Page Enhancements ========== */
+.about-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.about-card {
+  background-color: #681818;
+  border-radius: 10px;
+  padding: 20px 30px;
+  margin-bottom: 25px;
+  color: #fcfcfc;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  
+}
+
+.section-heading {
+  font-size: 1.8rem;
+  color: #681818;
+  margin: 20px 0 10px;
+  padding-left: 6px;
+  border-left: 4px solid #000000;
+}
+
+.about-card table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff3f3;
+  margin-top: 10px;
+}
+
+.about-card th, .about-card td {
+  padding: 10px;
+  border: 1px solid #ffffff;
+  text-align: center;
+}
+
+.about-card th {
+  background-color: #9cccbb;
+}
+
+.about-card details summary {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #fffefe;
+  margin-bottom: 10px;
+}
+
+.about-card details p {
+  color: #fffcfc;
+  margin-top: 5px;
+}

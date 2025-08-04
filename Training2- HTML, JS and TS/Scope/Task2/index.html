@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>API Data Consumer</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>API Data Consumer</h1>
+
+        <!-- Public API Section -->
+        <section class="api-section">
+            <h2>Public API - JSONPlaceholder Posts</h2>
+            <button id="loadPublicData" class="btn btn-primary">Load Posts</button>
+            <div id="publicApiData" class="data-container">
+                <p class="loading-text">Click the button to load posts from JSONPlaceholder API</p>
+            </div>
+        </section>
+
+        <!-- Secure API Section -->
+        <section class="api-section">
+            <h2>Secure API - OpenWeatherMap</h2>
+            <div class="location-section">
+                <label for="cityName">City Name:</label>
+                <input type="text" id="cityName" placeholder="Enter city name" value="Delhi">
+            </div>
+            <button id="loadWeatherData" class="btn btn-secondary">Load Weather Data</button>
+            <div id="secureApiData" class="data-container">
+                <p class="loading-text">Click the button to load weather data</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

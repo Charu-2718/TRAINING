@@ -1,0 +1,14 @@
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\bin\Debug\net8.0\Code1.exe
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\bin\Debug\net8.0\Code1.deps.json
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\bin\Debug\net8.0\Code1.runtimeconfig.json
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\bin\Debug\net8.0\Code1.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\bin\Debug\net8.0\Code1.pdb
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\Code1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\Code1.AssemblyInfoInputs.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\Code1.AssemblyInfo.cs
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\Code1.csproj.CoreCompileInputs.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\Code1.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\refint\Code1.dll
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\Code1.pdb
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\Code1.genruntimeconfig.cache
+C:\Users\GuptaCharu\OneDrive - Applied Information Sciences\Desktop\C#\Code1\Code1\obj\Debug\net8.0\ref\Code1.dll

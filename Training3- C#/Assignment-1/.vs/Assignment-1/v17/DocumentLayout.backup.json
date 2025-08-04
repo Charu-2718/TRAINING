@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment1\\Program2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment1\\Program7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program2.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program2.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Program2.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program2.cs",
+              "RelativeToolTip": "Assignment1\\Program2.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAwE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T11:59:18.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Program.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program.cs",
+              "RelativeToolTip": "Assignment1\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAABcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T11:58:53.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program7.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program7.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Program7.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\Training3- C#\\Assignment-1\\Assignment1\\Program7.cs",
+              "RelativeToolTip": "Assignment1\\Program7.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T11:58:49.553Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TypeScript Item Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Item Manager (TypeScript)</h1>
+
+    <form id="itemForm">
+      <input type="text" id="itemName" placeholder="Item name" required />
+      
+      <select id="itemCategory" required>
+        <option value="" disabled selected>Select category</option>
+        <option value="Books">Books</option>
+        <option value="Contacts">Contacts</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <input type="text" id="itemDescription" placeholder="Description" required />
+      <input type="number" id="itemPrice" placeholder="Price" required />
+
+      <button type="submit">Add Item</button>
+      <button type="button" id="cancelEdit" style="display:none;">Cancel</button>
+    </form>
+
+    <table id="itemTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Description</th>
+          <th>Price (₹)</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="dist/script.js" defer></script>
+</body>
+</html>

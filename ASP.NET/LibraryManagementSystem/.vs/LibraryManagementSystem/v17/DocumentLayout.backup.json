@@ -1,0 +1,269 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\businesslayer\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\presentationlayer\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\businesslayer\\interfaces\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\interfaces\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\businesslayer\\interfaces\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\interfaces\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF20733-2BBA-4CB1-9068-5874D2CD1301}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\dataaccesslayer\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFF20733-2BBA-4CB1-9068-5874D2CD1301}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF20733-2BBA-4CB1-9068-5874D2CD1301}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\dataaccesslayer\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFF20733-2BBA-4CB1-9068-5874D2CD1301}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF20733-2BBA-4CB1-9068-5874D2CD1301}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\dataaccesslayer\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFF20733-2BBA-4CB1-9068-5874D2CD1301}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\presentationlayer\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\businesslayer\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\businesslayer\\dtos\\dtomodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\dtos\\dtomodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\presentationlayer\\presentationlayer.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\presentationlayer.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\presentationlayer\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B26F3B49-BBFE-43AF-B7E7-7516E4379AE2}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\librarymanagementsystem\\businesslayer\\businesslayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A447ACD6-E15A-4BDC-9D40-374B20BDCE00}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\businesslayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:20:00.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\Models\\Author.cs",
+              "RelativeToolTip": "DataAccessLayer\\Models\\Author.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:21:16.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\Models\\Book.cs",
+              "RelativeToolTip": "DataAccessLayer\\Models\\Book.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:20:54.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Services\\AuthorService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Services\\AuthorService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Services\\AuthorService.cs",
+              "RelativeToolTip": "BusinessLayer\\Services\\AuthorService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:25:14.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Interfaces\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Interfaces\\IAuthorService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Interfaces\\IAuthorService.cs",
+              "RelativeToolTip": "BusinessLayer\\Interfaces\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:26:13.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Interfaces\\IBookService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Interfaces\\IBookService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Interfaces\\IBookService.cs",
+              "RelativeToolTip": "BusinessLayer\\Interfaces\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:25:50.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwvzEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:18:29.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowGsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:18:16.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Program.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Program.cs",
+              "RelativeToolTip": "PresentationLayer\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:15:21.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DtoModels.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\DTOs\\DtoModels.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\DTOs\\DtoModels.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\DTOs\\DtoModels.cs",
+              "RelativeToolTip": "BusinessLayer\\DTOs\\DtoModels.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAA8wDgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:23:36.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\Services\\BookService.cs",
+              "RelativeToolTip": "BusinessLayer\\Services\\BookService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:24:42.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PresentationLayer.http",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\PresentationLayer.http",
+              "RelativeDocumentMoniker": "PresentationLayer\\PresentationLayer.http",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\PresentationLayer.http",
+              "RelativeToolTip": "PresentationLayer\\PresentationLayer.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-04T02:44:36.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PresentationLayer\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PresentationLayer\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T11:44:39.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\appsettings.json",
+              "RelativeDocumentMoniker": "PresentationLayer\\appsettings.json",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\PresentationLayer\\appsettings.json",
+              "RelativeToolTip": "PresentationLayer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T11:33:38.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BusinessLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\BusinessLayer.csproj",
+              "RelativeDocumentMoniker": "BusinessLayer\\BusinessLayer.csproj",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\BusinessLayer.csproj",
+              "RelativeToolTip": "BusinessLayer\\BusinessLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-03T11:22:06.181Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

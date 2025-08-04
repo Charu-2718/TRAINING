@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #54374d;
+}
+
+h1 {
+  text-align: center;
+  background: transparent;
+  color: #ffffff;
+  padding: 10px;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar {
+  width: 25%;
+  background-color: #6e5f6c;
+  padding: 10px;
+  height: 100vh;
+  overflow-y: scroll;
+}
+
+.main-content {
+  width: 75%;
+  padding: 10px;
+  overflow-y: scroll;
+  height: 90vh;
+}
+
+.user {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #ccc;
+}
+
+.user:hover {
+  background-color: #503152;
+}
+
+.card {
+  border: 2px solid #000000;
+  background: #7a6279;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.todo.done {
+  text-decoration: line-through;
+  color: green;
+}
+.todo:not(.done) {
+  color: red;
+}
+
+.view-comments-btn {
+  background-color: #4CAF50; 
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.view-comments-btn:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+#search {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
