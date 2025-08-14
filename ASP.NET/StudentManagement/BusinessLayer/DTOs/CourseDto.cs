@@ -20,8 +20,13 @@ namespace BusinessLayer.DTOs
         public int Id { get; set; }
 
         [Required]
+        //[Required] tells the validation system: This field must be provided.
+        //i.e. , it cannot be null or empty.
+        [StringLength(10)]
         public string CourseCode { get; set; }
+        [Required, StringLength(50)]
         public string CourseName { get; set; }
+        [Range(1, 6)]//The value must be between min and max
         public int Credits { get; set; }
         public string? Department { get; set; }
         public string? Instructor { get; set; }

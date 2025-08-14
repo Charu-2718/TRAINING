@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj": {}
+    "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj": {}
   },
   "projects": {
-    "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj": {
+    "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj",
+        "projectUniqueName": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj",
         "projectName": "DataAccessLayer",
-        "projectPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj",
+        "projectPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\LibraryManagementSystem\\DataAccessLayer\\DataAccessLayer.csproj",
         "packagesPath": "C:\\Users\\GuptaCharu\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\DataAccessLayer\\obj\\",
+        "outputPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\LibraryManagementSystem\\DataAccessLayer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

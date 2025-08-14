@@ -5,6 +5,17 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAll", builder =>
+    {
+        builder
+            .AllowAnyOrigin()
+            .AllowAnyHeader()
+            .AllowAnyMethod();
+    });
+});
+
 // Add the database context so EF Core can talk to SQL Server.
 // It gets the connection string named "DefaultConnection" from configuration.
 builder.Services.AddDbContext<AppDbContext>(options =>
@@ -41,6 +52,9 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
+
+app.UseCors("AllowAll");
+
 
 // Redirect HTTP requests to HTTPS.
 app.UseHttpsRedirection();

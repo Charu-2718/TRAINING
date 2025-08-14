@@ -630,7 +630,8 @@
     "schemas": {
       "CourseDto": {
         "required": [
-          "courseCode"
+          "courseCode",
+          "courseName"
         ],
         "type": "object",
         "properties": {
@@ -639,14 +640,18 @@
             "format": "int32"
           },
           "courseCode": {
-            "minLength": 1,
+            "maxLength": 10,
+            "minLength": 0,
             "type": "string"
           },
           "courseName": {
-            "type": "string",
-            "nullable": true
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string"
           },
           "credits": {
+            "maximum": 6,
+            "minimum": 1,
             "type": "integer",
             "format": "int32"
           },
@@ -689,6 +694,13 @@
         "additionalProperties": { }
       },
       "StudentDto": {
+        "required": [
+          "department",
+          "email",
+          "firstName",
+          "lastName",
+          "phoneNumber"
+        ],
         "type": "object",
         "properties": {
           "id": {
@@ -696,30 +708,38 @@
             "format": "int32"
           },
           "firstName": {
-            "type": "string",
-            "nullable": true
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string"
           },
           "lastName": {
-            "type": "string",
-            "nullable": true
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string"
           },
           "email": {
+            "minLength": 1,
             "type": "string",
-            "nullable": true
+            "format": "email"
           },
           "phoneNumber": {
+            "minLength": 1,
             "type": "string",
-            "nullable": true
+            "format": "tel"
           },
           "department": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "year": {
+            "maximum": 4,
+            "minimum": 1,
             "type": "integer",
             "format": "int32"
           },
           "gpa": {
+            "maximum": 4,
+            "minimum": 0,
             "type": "number",
             "format": "double"
           },

@@ -1,54 +1,70 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\",
+  "WorkspaceRootPath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\businesslayer\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\businesslayer\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\businesslayer\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\presentationlayer\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\presentationlayer\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\presentationlayer\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\dataaccesslayer\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\businesslayer\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\dataaccesslayer\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\dataaccesslayer\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\businesslayer\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\presentationlayer\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\presentationlayer\\presentationlayer.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\presentationlayer.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\presentationlayer\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\presentationlayer\\presentationlayer.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B294443C-2C6A-4B71-AFAB-ABC48F047E77}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\presentationlayer.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\dataaccesslayer\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\businesslayer\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\businesslayer\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\businesslayer\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\businesslayer\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\dataaccesslayer\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\studentmanagement\\businesslayer\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\dataaccesslayer\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7FBB33-F902-4B3C-80E5-E3A7D031B82B}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\businesslayer\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\guptacharu\\onedrive - applied information sciences\\desktop\\training\\asp.net\\studentmanagement\\businesslayer\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E51FBF1F-45EB-4519-9E69-D8BA1815E31C}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,161 +74,199 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "StudentsController.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\PresentationLayer\\Controllers\\StudentsController.cs",
-              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\StudentsController.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\PresentationLayer\\Controllers\\StudentsController.cs",
-              "RelativeToolTip": "PresentationLayer\\Controllers\\StudentsController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:16:19.666Z",
-              "EditorCaption": ""
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\appsettings.json",
+              "RelativeDocumentMoniker": "PresentationLayer\\appsettings.json",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\appsettings.json",
+              "RelativeToolTip": "PresentationLayer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T05:20:40.599Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ICourseService.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Interfaces\\ICourseService.cs",
-              "RelativeDocumentMoniker": "BusinessLayer\\Interfaces\\ICourseService.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Interfaces\\ICourseService.cs",
-              "RelativeToolTip": "BusinessLayer\\Interfaces\\ICourseService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:00:40.406Z",
-              "EditorCaption": ""
+              "DocumentIndex": 7,
+              "Title": "PresentationLayer.http",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\PresentationLayer.http",
+              "RelativeDocumentMoniker": "PresentationLayer\\PresentationLayer.http",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\PresentationLayer.http",
+              "RelativeToolTip": "PresentationLayer\\PresentationLayer.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-08T05:20:34.76Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CourseService.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Services\\CourseService.cs",
-              "RelativeDocumentMoniker": "BusinessLayer\\Services\\CourseService.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Services\\CourseService.cs",
-              "RelativeToolTip": "BusinessLayer\\Services\\CourseService.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAADwvxkAAAAQAAAAAAAAAA==",
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAswJEAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:09:06.34Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-04T02:16:19.666Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CoursesController.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\PresentationLayer\\Controllers\\CoursesController.cs",
-              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\CoursesController.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\PresentationLayer\\Controllers\\CoursesController.cs",
-              "RelativeToolTip": "PresentationLayer\\Controllers\\CoursesController.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAkwFEAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:16:14.693Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\PresentationLayer\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Program.cs",
               "RelativeDocumentMoniker": "PresentationLayer\\Program.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\PresentationLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Program.cs",
               "RelativeToolTip": "PresentationLayer\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:23:06.873Z",
+              "WhenOpened": "2025-08-04T02:23:06.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\DTOs\\StudentDto.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\DTOs\\StudentDto.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\DTOs\\StudentDto.cs",
+              "RelativeToolTip": "BusinessLayer\\DTOs\\StudentDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:00:00.964Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Course.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\DataAccessLayer\\Models\\Course.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\Course.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\DataAccessLayer\\Models\\Course.cs",
-              "RelativeToolTip": "DataAccessLayer\\Models\\Course.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:51:18.151Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\DataAccessLayer\\Models\\Student.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\Student.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\DataAccessLayer\\Models\\Student.cs",
-              "RelativeToolTip": "DataAccessLayer\\Models\\Student.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAowCMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T04:33:10.211Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "CourseDto.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\DTOs\\CourseDto.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\DTOs\\CourseDto.cs",
               "RelativeDocumentMoniker": "BusinessLayer\\DTOs\\CourseDto.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\DTOs\\CourseDto.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\DTOs\\CourseDto.cs",
               "RelativeToolTip": "BusinessLayer\\DTOs\\CourseDto.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T01:54:24.912Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-04T01:54:24.912Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\DataAccessLayer\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\DataAccessLayer\\AppDbContext.cs",
-              "RelativeToolTip": "DataAccessLayer\\AppDbContext.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Services\\CourseService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Services\\CourseService.cs",
+              "RelativeToolTip": "BusinessLayer\\Services\\CourseService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAqwGQAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T05:24:10.389Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-04T02:09:06.34Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "StudentService.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Services\\StudentService.cs",
-              "RelativeDocumentMoniker": "BusinessLayer\\Services\\StudentService.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Services\\StudentService.cs",
-              "RelativeToolTip": "BusinessLayer\\Services\\StudentService.cs",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAswHEAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T05:24:14.994Z",
-              "EditorCaption": ""
+              "Title": "PresentationLayer",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\PresentationLayer.csproj",
+              "RelativeDocumentMoniker": "PresentationLayer\\PresentationLayer.csproj",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\PresentationLayer.csproj",
+              "RelativeToolTip": "PresentationLayer\\PresentationLayer.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T05:20:49.178Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "IStudentService.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Interfaces\\IStudentService.cs",
-              "RelativeDocumentMoniker": "BusinessLayer\\Interfaces\\IStudentService.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\Interfaces\\IStudentService.cs",
-              "RelativeToolTip": "BusinessLayer\\Interfaces\\IStudentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\DataAccessLayer\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\DataAccessLayer\\AppDbContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\AppDbContext.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:07:53.846Z"
+              "WhenOpened": "2025-08-04T05:24:10.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:16:14.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PresentationLayer\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\PresentationLayer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PresentationLayer\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T05:20:50.543Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "StudentDto.cs",
-              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\DTOs\\StudentDto.cs",
-              "RelativeDocumentMoniker": "BusinessLayer\\DTOs\\StudentDto.cs",
-              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\StudentManagement\\BusinessLayer\\DTOs\\StudentDto.cs",
-              "RelativeToolTip": "BusinessLayer\\DTOs\\StudentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Services\\StudentService.cs",
+              "RelativeToolTip": "BusinessLayer\\Services\\StudentService.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAuwHoAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T02:00:00.964Z"
+              "WhenOpened": "2025-08-04T05:24:14.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\DataAccessLayer\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\DataAccessLayer\\Models\\Course.cs",
+              "RelativeToolTip": "DataAccessLayer\\Models\\Course.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:51:18.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\DataAccessLayer\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\DataAccessLayer\\Models\\Student.cs",
+              "RelativeToolTip": "DataAccessLayer\\Models\\Student.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wBYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T04:33:10.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Interfaces\\ICourseService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Interfaces\\ICourseService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Interfaces\\ICourseService.cs",
+              "RelativeToolTip": "BusinessLayer\\Interfaces\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:00:40.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\StudentManagement\\BusinessLayer\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "BusinessLayer\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:07:53.846Z"
             }
           ]
         }

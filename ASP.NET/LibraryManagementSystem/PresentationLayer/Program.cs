@@ -6,6 +6,17 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAll", builder =>
+    {
+        builder
+            .AllowAnyOrigin()
+            .AllowAnyHeader()
+            .AllowAnyMethod();
+    });
+});
+
 // Add services to the container.
 builder.Services.AddControllers()
     .AddJsonOptions(o =>
@@ -22,6 +33,7 @@ builder.Services.AddScoped<IBookService, BookService>();
 
 var app = builder.Build();
 
+
 // No manual seeding here: HasData seeds via migrations.
 
 if (app.Environment.IsDevelopment())
@@ -30,7 +42,10 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
+app.UseCors("AllowAll");
 app.UseHttpsRedirection();
+
+
 app.UseAuthorization();
 app.MapControllers();
 app.Run();

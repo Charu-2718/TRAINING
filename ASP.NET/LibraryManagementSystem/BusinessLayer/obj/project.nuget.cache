@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FSJTSgLeKVQ=",
+  "dgSpecHash": "Jl5IFhqM/lE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\LibraryManagementSystem\\BusinessLayer\\BusinessLayer.csproj",
+  "projectFilePath": "C:\\Users\\GuptaCharu\\OneDrive - Applied Information Sciences\\Desktop\\TRAINING\\ASP.NET\\LibraryManagementSystem\\BusinessLayer\\BusinessLayer.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\GuptaCharu\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\GuptaCharu\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

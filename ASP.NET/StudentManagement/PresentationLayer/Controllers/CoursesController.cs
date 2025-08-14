@@ -67,12 +67,8 @@ namespace PresentationLayer.Controllers
         //FromBody means take the data from the request body and put it into this parameter
         public async Task<IActionResult> Create([FromBody] CourseDto dto)
         {
-            _logger.LogInformation("Creating course with code {Code}.", dto.CourseCode);
             if (!ModelState.IsValid)
-            {
-                _logger.LogWarning("Invalid model state for creating course: {Errors}.", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
                 return BadRequest(ModelState);
-            }
             try
             {
                 var created = await _svc.CreateAsync(dto);
@@ -94,10 +90,7 @@ namespace PresentationLayer.Controllers
             
             _logger.LogInformation("Updating course ID {Id}.", id);
             if (!ModelState.IsValid)
-            {
-                _logger.LogWarning("Invalid model state for updating course ID {Id}.", id);
                 return BadRequest(ModelState);
-            }
             try
             {
                 var ok = await _svc.UpdateAsync(id, dto);
